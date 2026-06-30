@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "flutter_soloud 4.0.2 (web)",
+      "request": "launch",
+      "type": "dart",
+      "program": "soloud_4_0_2/lib/main.dart",
+      "args": [
+        "--web-hostname",
+        "127.0.0.1",
+        "--web-port",
+        "8084"
+      ]
+    },
+    {
+      "name": "flutter_soloud ^4.0.11 (web)",
+      "request": "launch",
+      "type": "dart",
+      "program": "soloud_4_0_11/lib/main.dart",
+      "args": [
+        "--web-hostname",
+        "127.0.0.1",
+        "--web-port",
+        "8085"
+      ]
+    }
+  ]
+}
